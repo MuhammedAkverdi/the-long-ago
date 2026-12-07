@@ -1,101 +1,80 @@
 {
-  "topics": {
-    "ab92ff71": {
-      "attempts": 0,
-      "title": "A Day in the Life of a Merchant in Golden Age Baghdad",
-      "pitch": "Journey through the shaded markets and quiet courtyard homes of 9th-century Iraq during the peak of the Abbasid Caliphate.",
-      "status": "proposed"
-    },
-    "1871986f": {
-      "attempts": 0,
-      "title": "Why You Wouldn't Last a Week as an 18th-Century Kyoto Firefighter",
-      "pitch": "Discover how urban neighborhood brigades battled massive wooden-city blazes using bamboo pumps and sheer nerve.",
-      "status": "proposed"
-    },
-    "b61dc1ee": {
-      "attempts": 0,
-      "title": "What Was It Like to Be a Coffeehouse Waiter in 17th-Century Cairo?",
-      "pitch": "Step into bustling Ottoman cafes to see how servers managed rowdy patrons, spilled grounds, and shifting local laws.",
-      "status": "proposed"
-    },
-    "2873754b": {
-      "attempts": 0,
-      "title": "How a Lighthouse Keeper Lived in 19th-Century Britain",
-      "pitch": "Experience the quiet, regular routine and solitary beauty of maintaining a remote coastal lighthouse during the Victorian era.",
-      "status": "proposed"
-    },
-    "fe45819a": {
-      "pauses": 0,
-      "attempts": 1,
-      "remake_state": "done",
-      "title": "What Daily Life Was Like for Artisans in Ancient Egypt",
-      "work_slug": "20261126-fe45819a-a1",
-      "pitch": "Uncover the rich archaeological record of home routines, meals, and wages among the royal tomb builders of Deir el-Medina.",
-      "status": "produced"
-    },
-    "09d1a094": {
-      "attempts": 0,
-      "title": "How Ordinary Maya Farmers Lived in 8th-Century Mesoamerica",
-      "pitch": "Discover the soothing rhythms of daily agricultural work, hearthside meals, and family rituals in the lowland Maya countryside.",
-      "status": "proposed"
-    },
-    "95f564f7": {
-      "attempts": 0,
-      "title": "How Did Steppe Nomads Stay Warm at -40°C in a Felt Tent?",
-      "pitch": "Explore the ingenious insulation methods, specialized clothing layers, and high-calorie diets of 13th-century Mongol families.",
-      "status": "proposed"
-    },
-    "edfcca30": {
-      "attempts": 0,
-      "title": "Why Did Everyone in 11th-Century Song Dynasty Kaifeng Eat Out?",
-      "pitch": "Uncover the surprisingly modern takeout culture, night markets, and bustling restaurant menus of medieval China.",
-      "status": "proposed"
-    },
-    "59f8716e": {
-      "pauses": 0,
-      "attempts": 1,
-      "remake_state": "done",
-      "title": "A Day in the Life of a Glassmaker in 15th-Century Venice",
-      "work_slug": "20261203-59f8716e-a1",
-      "pitch": "Explore the secluded island of Murano to see how Renaissance craft families guarded their glassmaking secrets and managed daily home life.",
-      "status": "produced"
-    },
-    "d50ef841": {
-      "attempts": 0,
-      "title": "What Did Incan Road Messengers Eat While Running the Andes?",
-      "pitch": "Find out how empire couriers fueled their high-altitude sprints using freeze-dried rations and coca leaf bundles.",
-      "status": "proposed"
-    },
-    "dca1b867": {
-      "attempts": 0,
-      "title": "A Day in the Life of a Shopkeeper in 17th-Century Edo",
-      "pitch": "Step into the peaceful neighborhood quarters of feudal Japan to explore how urban merchant families lived, traded, and relaxed.",
-      "status": "proposed"
-    },
-    "b839b9ac": {
-      "attempts": 0,
-      "title": "How Did West African Market Women Carry a Trade Empire on Foot?",
-      "pitch": "Learn how 15th-century traders navigated complex currency systems, long-distance routes, and bustling urban stalls.",
-      "status": "proposed"
-    }
-  },
-  "scheduled": [],
-  "recent_structures": [
-    "year",
-    "day",
-    "objects",
-    "journey"
-  ],
-  "recent_styles": [
-    "doodle",
-    "doodle"
-  ],
   "episodes": {
-    "20261124-59f8716e-a1": {
-      "release_tag": "ep-20261124-59f8716e-a1",
-      "structure": "day",
-      "topic": "A Day in the Life of a Glassmaker in 15th-Century Venice",
+    "20261124-fe45819a-a1": {
+      "fact_check": "1 düzeltme uygulandı",
+      "release_tag": "ep-20261124-fe45819a-a1",
+      "minutes": 21.6,
+      "structure": "year",
+      "topic_id": "fe45819a",
+      "status": "rejected",
       "superseded": true,
+      "review_issue": 8,
+      "shorts": [
+        {
+          "file": "short0.mp4",
+          "title": "History's Very First Strike #shorts"
+        },
+        {
+          "file": "short1.mp4",
+          "title": "How Ancient Egyptians Lit the Tombs #shorts"
+        }
+      ],
+      "topic": "What Daily Life Was Like for Artisans in Ancient Egypt",
+      "slug": "20261124-fe45819a-a1",
+      "created": "2026-11-24T11:37:58.019475+00:00",
+      "title": "What Life Was Like for an Ancient Egyptian Tomb Builder",
+      "tags": [
+        "ancient egypt",
+        "ancient egypt daily life",
+        "deir el medina",
+        "valley of the kings",
+        "ancient artisans",
+        "ancient egypt documentary",
+        "how ordinary people lived",
+        "ancient history",
+        "the long ago",
+        "history documentary",
+        "ancient Egyptian strike",
+        "tomb builders ancient egypt",
+        "daily life in the ancient world",
+        "history",
+        "daily life in history",
+        "history documentary",
+        "medieval life",
+        "ancient history",
+        "sleep history"
+      ],
+      "description": "Nestled in the arid hills of western Thebes over three thousand years ago lay Set Ma’at, meaning The Place of Truth. Known today as Deir el-Medina, this secluded desert village was home to the royal stonecutters, sculptors, draughtsmen, and scribes who carved and painted the magnificent tombs in the Valley of the Kings.\n\nAway from the grand monuments of the pharaohs, these specialized artisans led remarkably structured daily lives. From eight-day work shifts inside subterranean tombs to domestic squabbles, legal rights for women, and history's first recorded labor strike over delayed grain rations, explore what life was truly like for the ordinary people behind ancient Egypt's eternal wonders.\n\nChapters:\n0:00 The Village at the Edge of the Desert\n2:52 The Ten-Day Week in the Valley\n5:58 Autumn Days and Domestic Rhythms\n8:57 Rest Days, Barter, and Side Businesses\n11:50 Festivals and Household Gods\n14:13 Heat, Sickness, and Healer's Care\n16:40 Hardship and the First Recorded Strike\n19:22 Echoes Across the Sands\n\nSources and further reading:\n- Baines, John, and Eyre, Christopher, \"Four Notes on Literacy\", Göttinger Miszellen 61 (1983)\n- Černý, Jaroslav, A Community of Workmen in Thebes in the Ramesside Period (1973)\n- Janssen, Jac. J., Commodity Prices from the Ramessid Period (1975)\n- Kemp, Barry J., Ancient Egypt: Anatomy of a Civilization (1989)\n- Lesko, Leonard H. (ed.), Pharaoh's Workers: The Villagers of Deir el-Medina (1994)\n- Meskell, Lynn, Private Life in New Kingdom Egypt (2002)\n- Valbelle, Dominique, \"Les Ouvriers de la Tombe\": Deir el-Médineh à l'époque ramesside (1985)\n- Vernus, Pascal, Affairs and Scandals in Ancient Egypt (2003)\n\nIllustrations are AI-generated artistic reconstructions, not historical images. Narration is AI-voiced; the script is researched from the sources below and reviewed before publishing.\n\n#history #dailylife #thelongago",
+      "type": "episode"
+    },
+    "20261124-59f8716e-a1": {
+      "fact_check": "0 düzeltme uygulandı",
+      "release_tag": "ep-20261124-59f8716e-a1",
+      "minutes": 25.8,
+      "title_options": [
+        "Why You Wouldn't Survive a Day as a Venetian Glassmaker",
+        "The Secret Life of 15th-Century Venetian Glassmakers",
+        "What Happened to Glassmakers Who Tried to Leave Venice"
+      ],
+      "structure": "day",
+      "topic_id": "59f8716e",
+      "status": "rejected",
+      "superseded": true,
+      "review_issue": 11,
+      "shorts": [
+        {
+          "file": "short0.mp4",
+          "title": "The Secret Prison of Venetian Glassmakers #shorts"
+        },
+        {
+          "file": "short1.mp4",
+          "title": "Why Venetian Glassmakers Drank Wine All Day #shorts"
+        }
+      ],
+      "topic": "A Day in the Life of a Glassmaker in 15th-Century Venice",
+      "slug": "20261124-59f8716e-a1",
+      "created": "2026-11-24T20:59:02.922661+00:00",
+      "title": "Why You Wouldn't Survive a Day as a Venetian Glassmaker",
       "tags": [
         "venetian glass",
         "murano glassmaking",
@@ -118,33 +97,33 @@
         "ancient history",
         "sleep history"
       ],
-      "slug": "20261124-59f8716e-a1",
-      "created": "2026-11-24T20:59:02.922661+00:00",
-      "fact_check": "0 düzeltme uygulandı",
-      "title_options": [
-        "Why You Wouldn't Survive a Day as a Venetian Glassmaker",
-        "The Secret Life of 15th-Century Venetian Glassmakers",
-        "What Happened to Glassmakers Who Tried to Leave Venice"
-      ],
-      "review_issue": 11,
-      "topic_id": "59f8716e",
-      "shorts": [
-        {
-          "file": "short0.mp4",
-          "title": "The Secret Prison of Venetian Glassmakers #shorts"
-        },
-        {
-          "file": "short1.mp4",
-          "title": "Why Venetian Glassmakers Drank Wine All Day #shorts"
-        }
-      ],
-      "type": "episode",
       "description": "In 1470, the small island of Murano in the Venetian lagoon held a global monopoly on the finest glass in the Western world, including the clear invention known as cristallo. Behind this incredible luxury was a brutal reality for ordinary artisans. Trapped on the island by the Venetian Republic under penalty of death or imprisonment, glassmakers worked near roaring furnaces reaching eleven hundred degrees Celsius.\n\nStep into the shoes of Alvise, an assistant glassmaker navigating pre-dawn shifts, blistering radiant heat, and heavy trade secrets. From drinking diluted table wine to survive dehydration to crushing imported Syrian plant ash, discover the quiet, relentless daily labor that built Venice's legendary glass empire.\n\nChapters:\n0:00 The Midnight Call of the Furnace\n3:02 The Fire and the Blowpipe\n6:19 Breakfast and the Secrets of the Ash\n10:31 The Shaping of Cristallo\n13:58 Midday Meal and the Eyes of the Council\n17:35 Crushing Pebbles and Filling Pots\n19:53 Tavern Lights and Guild Laws\n22:56 Night over Murano: Firelight and Reflection\n\nSources and further reading:\n- Goldthwaite, Richard A., *The Economy of Renaissance Florence* (1980)\n- McCray, W. Patrick, *Glassmaking in Renaissance Venice: The Fragile Art* (1999)\n- Romano, Dennis, *Patricians and Popolani: The Social Foundations of the Venetian Renaissance State* (1987)\n\nMade with AI: illustrations are AI-generated artistic reconstructions, not historical images, and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
-      "title": "Why You Wouldn't Survive a Day as a Venetian Glassmaker",
-      "minutes": 25.8,
-      "status": "rejected"
+      "type": "episode"
     },
     "20261126-fe45819a-a1": {
+      "fact_check": "2 düzeltme uygulandı",
+      "release_tag": "ep-20261126-fe45819a-a1",
+      "description": "Step back three thousand years to the isolated desert village of Deir el-Medina, where the artisans who carved the royal tombs of Egypt lived their daily lives. Discover how these stonecutters tracked their shifts with four-hour oil lamps, bartered surplus emmer wheat for pigs and sandals, and relied on a sophisticated system of credit and state rations.\n\nFrom mandatory weekends and local court assemblies to the very first recorded labor strike in human history, explore the surprisingly modern struggles of ordinary people working in the shadow of the pharaohs. Backed by real evidence from ancient ostraca, letters, and archaeological finds, this episode reveals the true rhythm of life along the Nile.\n\nChapters:\n0:00 Chapter 1: The Terracotta Lamp\n2:43 Chapter 2: The Copper Chisel\n5:19 Chapter 3: The Emmer Wheat Sack\n8:02 Chapter 4: The Limestone Ostracon\n10:47 Chapter 5: The Strike Papyrus\n\nSources and further reading:\n- Černý, Jaroslav, *A Community of Workmen at Thebes in the Ramesside Period* (1973)\n- Bierbrier, Morris, *The Tomb-Builders of the Pharaohs* (1982)\n- Romer, John, *Ancient Lives: Daily Life in Egypt of the Pharaohs* (1984)\n- McDowell, Andrea G., *Village Life in Ancient Egypt: Laundry Lists and Love Songs* (1999)\n- Meskell, Lynn, *Private Life in New Kingdom Egypt* (2002)\n\nPeriod pictures (real historical images, Wikimedia Commons):\n- Schiaparelli's excavations - Theban region, Deir el-Medina, Excavations at the village, temple and chapels, 1909-1914, photo 34 of 38 - Archivio fotografico Museo Egizio, Turin E00258.jpg (unknown, CC0): https://commons.wikimedia.org/wiki/File:Schiaparelli%27s_excavations_-_Theban_region,_Deir_el-Medina,_Excavations_at_the_village,_temple_and_chapels,_1909-1914,_photo_34_of_38_-_Archivio_fotografico_Museo_Egizio,_Turin_E00258.jpg\n\nMade with AI: most illustrations are AI-generated artistic reconstructions (the period pictures listed above are real), and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
+      "structure": "objects",
+      "hook_options": [
+        {
+          "text": "Earlier today you might have complained about your workweek or counted down the days until the weekend. Now rewind 3,150 years to the limestone tunnels of the pharaohs. A scribe named Qenherkhepeshef carefully tracks four-hour lamp burns to keep his two crews of stonecutters moving on schedule. Most people assume ancient labor was an endless, grueling march with no predictable schedule. But hundreds of detailed attendance logs show a strict ten-day week with built-in weekends and paid holiday breaks. What was the actual rhythm of daily work for the men who carved the royal tombs?",
+          "score": 10.0,
+          "why": "Perfect execution of the formula with a very strong contrast on work weeks and specific attendance logs."
+        },
+        {
+          "text": "This morning an alarm jolted you awake, you flipped an electric switch, and you grumbled through your commute. Now rewind 3,150 years to an arid ridge above Thebes. A scribe named Qenherkhepeshef crouches in total darkness, lighting a salt-soaked linen wick in a clay saucer before picking up his copper chisel. Most people assume the men who built the pharaohs' tombs were mistreated slaves working under a brutal whip. But thousands of ink-inscribed pottery flakes found in a dry well tell a very different story. What was daily life really like for these royal craftsmen?",
+          "score": 9.0,
+          "why": "Follows all formula steps precisely with a strong hook, specific person, and good evidence mention."
+        },
+        {
+          "text": "Tonight you might swipe a credit card for groceries or glance at your phone to check your work schedule. Now rewind 3,150 years to the desert valley of Deir el-Medina. A scribe named Qenherkhepeshef sits in a mudbrick house, weighing heavy copper chisels on a scale and tallying monthly payouts of emmer wheat and barley. Popular culture imagines ancient Egyptians surviving on backbreaking labor without personal freedoms. Yet surviving legal transcripts and workplace attendance rosters reveal a shockingly organized, self-governing community. What did ordinary existence look like when your salary was paid in raw grain?",
+          "score": 9.0,
+          "why": "Excellent use of specific details like emmer wheat and legal transcripts matching the formula well."
+        }
+      ],
+      "format": "motion",
+      "title": "Why You Wouldn't Last a Week as an Ancient Egyptian Tomb Builder",
       "tags": [
         "ancient egypt",
         "daily life in history",
@@ -167,9 +146,17 @@
         "ancient history",
         "sleep history"
       ],
-      "format": "motion",
-      "review_issue": 13,
+      "type": "episode",
+      "visual_style": "doodle",
+      "minutes": 13.5,
+      "title_options": [
+        "Why You Wouldn't Last a Week as an Ancient Egyptian Tomb Builder",
+        "What Did Ancient Egyptian Artisans Actually Do All Day?",
+        "What Happened When the World's First Labor Strike Began"
+      ],
       "topic_id": "fe45819a",
+      "archival": 1,
+      "review_issue": 13,
       "shorts": [
         {
           "file": "short0.mp4",
@@ -188,102 +175,16 @@
           "title": "The First Strike in History #shorts"
         }
       ],
-      "type": "episode",
-      "hook_options": [
-        {
-          "text": "Earlier today you might have complained about your workweek or counted down the days until the weekend. Now rewind 3,150 years to the limestone tunnels of the pharaohs. A scribe named Qenherkhepeshef carefully tracks four-hour lamp burns to keep his two crews of stonecutters moving on schedule. Most people assume ancient labor was an endless, grueling march with no predictable schedule. But hundreds of detailed attendance logs show a strict ten-day week with built-in weekends and paid holiday breaks. What was the actual rhythm of daily work for the men who carved the royal tombs?",
-          "score": 10.0,
-          "why": "Perfect execution of the formula with a very strong contrast on work weeks and specific attendance logs."
-        },
-        {
-          "text": "This morning an alarm jolted you awake, you flipped an electric switch, and you grumbled through your commute. Now rewind 3,150 years to an arid ridge above Thebes. A scribe named Qenherkhepeshef crouches in total darkness, lighting a salt-soaked linen wick in a clay saucer before picking up his copper chisel. Most people assume the men who built the pharaohs' tombs were mistreated slaves working under a brutal whip. But thousands of ink-inscribed pottery flakes found in a dry well tell a very different story. What was daily life really like for these royal craftsmen?",
-          "score": 9.0,
-          "why": "Follows all formula steps precisely with a strong hook, specific person, and good evidence mention."
-        },
-        {
-          "text": "Tonight you might swipe a credit card for groceries or glance at your phone to check your work schedule. Now rewind 3,150 years to the desert valley of Deir el-Medina. A scribe named Qenherkhepeshef sits in a mudbrick house, weighing heavy copper chisels on a scale and tallying monthly payouts of emmer wheat and barley. Popular culture imagines ancient Egyptians surviving on backbreaking labor without personal freedoms. Yet surviving legal transcripts and workplace attendance rosters reveal a shockingly organized, self-governing community. What did ordinary existence look like when your salary was paid in raw grain?",
-          "score": 9.0,
-          "why": "Excellent use of specific details like emmer wheat and legal transcripts matching the formula well."
-        }
-      ],
-      "visual_style": "doodle",
-      "title": "Why You Wouldn't Last a Week as an Ancient Egyptian Tomb Builder",
-      "release_tag": "ep-20261126-fe45819a-a1",
-      "structure": "objects",
       "topic": "What Daily Life Was Like for Artisans in Ancient Egypt",
       "slug": "20261126-fe45819a-a1",
-      "fact_check": "2 düzeltme uygulandı",
       "created": "2026-11-26T21:07:18.813401+00:00",
-      "title_options": [
-        "Why You Wouldn't Last a Week as an Ancient Egyptian Tomb Builder",
-        "What Did Ancient Egyptian Artisans Actually Do All Day?",
-        "What Happened When the World's First Labor Strike Began"
-      ],
-      "description": "Step back three thousand years to the isolated desert village of Deir el-Medina, where the artisans who carved the royal tombs of Egypt lived their daily lives. Discover how these stonecutters tracked their shifts with four-hour oil lamps, bartered surplus emmer wheat for pigs and sandals, and relied on a sophisticated system of credit and state rations.\n\nFrom mandatory weekends and local court assemblies to the very first recorded labor strike in human history, explore the surprisingly modern struggles of ordinary people working in the shadow of the pharaohs. Backed by real evidence from ancient ostraca, letters, and archaeological finds, this episode reveals the true rhythm of life along the Nile.\n\nChapters:\n0:00 Chapter 1: The Terracotta Lamp\n2:43 Chapter 2: The Copper Chisel\n5:19 Chapter 3: The Emmer Wheat Sack\n8:02 Chapter 4: The Limestone Ostracon\n10:47 Chapter 5: The Strike Papyrus\n\nSources and further reading:\n- Černý, Jaroslav, *A Community of Workmen at Thebes in the Ramesside Period* (1973)\n- Bierbrier, Morris, *The Tomb-Builders of the Pharaohs* (1982)\n- Romer, John, *Ancient Lives: Daily Life in Egypt of the Pharaohs* (1984)\n- McDowell, Andrea G., *Village Life in Ancient Egypt: Laundry Lists and Love Songs* (1999)\n- Meskell, Lynn, *Private Life in New Kingdom Egypt* (2002)\n\nPeriod pictures (real historical images, Wikimedia Commons):\n- Schiaparelli's excavations - Theban region, Deir el-Medina, Excavations at the village, temple and chapels, 1909-1914, photo 34 of 38 - Archivio fotografico Museo Egizio, Turin E00258.jpg (unknown, CC0): https://commons.wikimedia.org/wiki/File:Schiaparelli%27s_excavations_-_Theban_region,_Deir_el-Medina,_Excavations_at_the_village,_temple_and_chapels,_1909-1914,_photo_34_of_38_-_Archivio_fotografico_Museo_Egizio,_Turin_E00258.jpg\n\nMade with AI: most illustrations are AI-generated artistic reconstructions (the period pictures listed above are real), and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
-      "minutes": 13.5,
-      "archival": 1,
       "status": "produced"
     },
-    "20261124-fe45819a-a1": {
-      "release_tag": "ep-20261124-fe45819a-a1",
-      "structure": "year",
-      "topic": "What Daily Life Was Like for Artisans in Ancient Egypt",
-      "superseded": true,
-      "tags": [
-        "ancient egypt",
-        "ancient egypt daily life",
-        "deir el medina",
-        "valley of the kings",
-        "ancient artisans",
-        "ancient egypt documentary",
-        "how ordinary people lived",
-        "ancient history",
-        "the long ago",
-        "history documentary",
-        "ancient Egyptian strike",
-        "tomb builders ancient egypt",
-        "daily life in the ancient world",
-        "history",
-        "daily life in history",
-        "history documentary",
-        "medieval life",
-        "ancient history",
-        "sleep history"
-      ],
-      "slug": "20261124-fe45819a-a1",
-      "created": "2026-11-24T11:37:58.019475+00:00",
-      "fact_check": "1 düzeltme uygulandı",
-      "review_issue": 8,
-      "topic_id": "fe45819a",
-      "shorts": [
-        {
-          "file": "short0.mp4",
-          "title": "History's Very First Strike #shorts"
-        },
-        {
-          "file": "short1.mp4",
-          "title": "How Ancient Egyptians Lit the Tombs #shorts"
-        }
-      ],
-      "type": "episode",
-      "description": "Nestled in the arid hills of western Thebes over three thousand years ago lay Set Ma’at, meaning The Place of Truth. Known today as Deir el-Medina, this secluded desert village was home to the royal stonecutters, sculptors, draughtsmen, and scribes who carved and painted the magnificent tombs in the Valley of the Kings.\n\nAway from the grand monuments of the pharaohs, these specialized artisans led remarkably structured daily lives. From eight-day work shifts inside subterranean tombs to domestic squabbles, legal rights for women, and history's first recorded labor strike over delayed grain rations, explore what life was truly like for the ordinary people behind ancient Egypt's eternal wonders.\n\nChapters:\n0:00 The Village at the Edge of the Desert\n2:52 The Ten-Day Week in the Valley\n5:58 Autumn Days and Domestic Rhythms\n8:57 Rest Days, Barter, and Side Businesses\n11:50 Festivals and Household Gods\n14:13 Heat, Sickness, and Healer's Care\n16:40 Hardship and the First Recorded Strike\n19:22 Echoes Across the Sands\n\nSources and further reading:\n- Baines, John, and Eyre, Christopher, \"Four Notes on Literacy\", Göttinger Miszellen 61 (1983)\n- Černý, Jaroslav, A Community of Workmen in Thebes in the Ramesside Period (1973)\n- Janssen, Jac. J., Commodity Prices from the Ramessid Period (1975)\n- Kemp, Barry J., Ancient Egypt: Anatomy of a Civilization (1989)\n- Lesko, Leonard H. (ed.), Pharaoh's Workers: The Villagers of Deir el-Medina (1994)\n- Meskell, Lynn, Private Life in New Kingdom Egypt (2002)\n- Valbelle, Dominique, \"Les Ouvriers de la Tombe\": Deir el-Médineh à l'époque ramesside (1985)\n- Vernus, Pascal, Affairs and Scandals in Ancient Egypt (2003)\n\nIllustrations are AI-generated artistic reconstructions, not historical images. Narration is AI-voiced; the script is researched from the sources below and reviewed before publishing.\n\n#history #dailylife #thelongago",
-      "title": "What Life Was Like for an Ancient Egyptian Tomb Builder",
-      "minutes": 21.6,
-      "status": "rejected"
-    },
     "20261203-59f8716e-a1": {
-      "slug": "20261203-59f8716e-a1",
-      "type": "episode",
-      "topic": "A Day in the Life of a Glassmaker in 15th-Century Venice",
-      "title": "Why You Wouldn't Last a Day as a Venetian Glassmaker",
-      "title_options": [
-        "Why You Wouldn't Last a Day as a Venetian Glassmaker",
-        "What Happened When a Glassmaker Tried to Escape Venice?",
-        "How Dangerous Was Life on the Island of Murano?"
-      ],
+      "fact_check": "2 düzeltme uygulandı",
+      "release_tag": "ep-20261203-59f8716e-a1",
+      "description": "Step into the smoke-choked glass furnaces of 15th-century Venice and discover the harsh daily reality of a master glassmaker on the island of Murano. While their delicate wares built an empire, these artisans lived as state prisoners bound to the lagoon under threat of death.\n\nExplore how guild statutes, hazardous working conditions, and golden handcuffs kept craftsmen trapped in a shimmering monopoly. From treating terrible burns with egg whites to dodging state spies, experience the surprising ordinary life behind history's most famous glass.\n\nChapters:\n0:00 The Golden Prison of the Lagoon\n2:27 The Market and the Hearth\n4:21 Into the Inferno of the Camin\n6:37 The Sanctuary of the Mosaic\n8:43 The Price of Secrets\n\nSources and further reading:\n- Brown, Patricia Fortini, *Private Lives in Renaissance Venice: Art, Architecture, and the Family* (2004).\n- Lane, Frederic Chapin, *Venice: A Maritime Republic* (1973).\n- Mack, Rosamond E., *Bazaar to Piazza: Islamic Trade and Italian Art, 1300–1600* (2001).\n- Trivellato, Francesca, *The Familiarity of Strangers: The Sephardic Diaspora, Livorno, and Cross-Cultural Trade in the Early Modern Period* (2009 - for broader \n\nPeriod pictures (real historical images, Wikimedia Commons):\n- Murano, santi maria e donato (duomo), interno, mosaico della madre di dio, 1200-50 ca. 03.jpg (Sailko, CC BY 3.0): https://commons.wikimedia.org/wiki/File:Murano,_santi_maria_e_donato_(duomo),_interno,_mosaico_della_madre_di_dio,_1200-50_ca._03.jpg\n\nMade with AI: most illustrations are AI-generated artistic reconstructions (the period pictures listed above are real), and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
       "structure": "journey",
-      "minutes": 10.6,
-      "visual_style": "doodle",
       "hook_options": [
         {
           "text": "This morning an alarm screamed at you to wake up, and you hit snooze while wrapped in synthetic fleece. Now rewind six hundred years. Alvise stands drenched in sweat before a four-hundred-degree brick furnace on the smoke-choked island of Murano, gripping an iron blowpipe with blistered hands. Everyone assumes medieval craftsmen were free to pack up and seek their fortune elsewhere whenever they pleased. But guild statutes, court records, and state interrogation files prove that stepping onto an outbound mainland ship could cost a glassmaker his life. Why was a simple artisan treated like a prisoner of state?",
@@ -301,10 +202,8 @@
           "why": "Great sensory contrast between modern thermostat and historical furnace."
         }
       ],
-      "archival": 1,
       "format": "motion",
-      "fact_check": "2 düzeltme uygulandı",
-      "description": "Step into the smoke-choked glass furnaces of 15th-century Venice and discover the harsh daily reality of a master glassmaker on the island of Murano. While their delicate wares built an empire, these artisans lived as state prisoners bound to the lagoon under threat of death.\n\nExplore how guild statutes, hazardous working conditions, and golden handcuffs kept craftsmen trapped in a shimmering monopoly. From treating terrible burns with egg whites to dodging state spies, experience the surprising ordinary life behind history's most famous glass.\n\nChapters:\n0:00 The Golden Prison of the Lagoon\n2:27 The Market and the Hearth\n4:21 Into the Inferno of the Camin\n6:37 The Sanctuary of the Mosaic\n8:43 The Price of Secrets\n\nSources and further reading:\n- Brown, Patricia Fortini, *Private Lives in Renaissance Venice: Art, Architecture, and the Family* (2004).\n- Lane, Frederic Chapin, *Venice: A Maritime Republic* (1973).\n- Mack, Rosamond E., *Bazaar to Piazza: Islamic Trade and Italian Art, 1300–1600* (2001).\n- Trivellato, Francesca, *The Familiarity of Strangers: The Sephardic Diaspora, Livorno, and Cross-Cultural Trade in the Early Modern Period* (2009 - for broader \n\nPeriod pictures (real historical images, Wikimedia Commons):\n- Murano, santi maria e donato (duomo), interno, mosaico della madre di dio, 1200-50 ca. 03.jpg (Sailko, CC BY 3.0): https://commons.wikimedia.org/wiki/File:Murano,_santi_maria_e_donato_(duomo),_interno,_mosaico_della_madre_di_dio,_1200-50_ca._03.jpg\n\nMade with AI: most illustrations are AI-generated artistic reconstructions (the period pictures listed above are real), and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
+      "title": "Why You Wouldn't Last a Day as a Venetian Glassmaker",
       "tags": [
         "Venice history",
         "Murano glass",
@@ -326,6 +225,17 @@
         "ancient history",
         "sleep history"
       ],
+      "type": "episode",
+      "visual_style": "doodle",
+      "minutes": 10.6,
+      "title_options": [
+        "Why You Wouldn't Last a Day as a Venetian Glassmaker",
+        "What Happened When a Glassmaker Tried to Escape Venice?",
+        "How Dangerous Was Life on the Island of Murano?"
+      ],
+      "archival": 1,
+      "topic_id": "59f8716e",
+      "review_issue": 17,
       "shorts": [
         {
           "file": "short0.mp4",
@@ -344,11 +254,137 @@
           "title": "Why Glassmakers Cough Up Blood in Venice #shorts"
         }
       ],
-      "status": "produced",
+      "topic": "A Day in the Life of a Glassmaker in 15th-Century Venice",
+      "slug": "20261203-59f8716e-a1",
       "created": "2026-12-03T11:44:32.289928+00:00",
-      "topic_id": "59f8716e",
-      "release_tag": "ep-20261203-59f8716e-a1",
-      "review_issue": 17
+      "status": "produced"
     }
-  }
+  },
+  "topics": {
+    "1871986f": {
+      "attempts": 0,
+      "pitch": "Discover how urban neighborhood brigades battled massive wooden-city blazes using bamboo pumps and sheer nerve.",
+      "title": "Why You Wouldn't Last a Week as an 18th-Century Kyoto Firefighter",
+      "status": "proposed"
+    },
+    "b839b9ac": {
+      "attempts": 0,
+      "pitch": "Learn how 15th-century traders navigated complex currency systems, long-distance routes, and bustling urban stalls.",
+      "title": "How Did West African Market Women Carry a Trade Empire on Foot?",
+      "status": "proposed"
+    },
+    "b61dc1ee": {
+      "attempts": 0,
+      "pitch": "Step into bustling Ottoman cafes to see how servers managed rowdy patrons, spilled grounds, and shifting local laws.",
+      "title": "What Was It Like to Be a Coffeehouse Waiter in 17th-Century Cairo?",
+      "status": "proposed"
+    },
+    "edfcca30": {
+      "attempts": 0,
+      "pitch": "Uncover the surprisingly modern takeout culture, night markets, and bustling restaurant menus of medieval China.",
+      "title": "Why Did Everyone in 11th-Century Song Dynasty Kaifeng Eat Out?",
+      "status": "proposed"
+    },
+    "550d71eb": {
+      "title": "How Did Great Lakes Loggers Survive -30°C Winters in the 1800s?",
+      "pitch": "Examines 19th-century lumber camp wage logs and mess hall receipts to explain how workers consumed 6,000 calories a day to fell massive timber in sub-zero wilderness.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "2873754b": {
+      "attempts": 0,
+      "pitch": "Experience the quiet, regular routine and solitary beauty of maintaining a remote coastal lighthouse during the Victorian era.",
+      "title": "How a Lighthouse Keeper Lived in 19th-Century Britain",
+      "status": "proposed"
+    },
+    "95f564f7": {
+      "attempts": 0,
+      "pitch": "Explore the ingenious insulation methods, specialized clothing layers, and high-calorie diets of 13th-century Mongol families.",
+      "title": "How Did Steppe Nomads Stay Warm at -40°C in a Felt Tent?",
+      "status": "proposed"
+    },
+    "546f22fa": {
+      "title": "How Did 18th-Century Korean Ice Harvesters Keep Seoul Cold in Summer?",
+      "pitch": "Uses Joseon Dynasty royal registry accounts and frost-house architecture to show how river workers carved massive ice blocks in winter to preserve food for the capital.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "a4bcb487": {
+      "title": "Why You Wouldn't Last a Week in a 4,000-Year-Old Mesopotamian School",
+      "pitch": "Draws on surviving Sumerian clay tablet essays where ancient schoolboys complained about strict tutors, dawn-to-dusk copying drills, and constant punishment.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "c320b8e0": {
+      "title": "What Was It Like to Be a Dhow Sailor on the 14th-Century Swahili Coast?",
+      "pitch": "Viewers will explore monsoon trade logs and medieval shipwrecks to see how ordinary sailors navigated the Indian Ocean on wooden ships stitched together with coconut fiber.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "d50ef841": {
+      "attempts": 0,
+      "pitch": "Find out how empire couriers fueled their high-altitude sprints using freeze-dried rations and coca leaf bundles.",
+      "title": "What Did Incan Road Messengers Eat While Running the Andes?",
+      "status": "proposed"
+    },
+    "ab92ff71": {
+      "attempts": 0,
+      "pitch": "Journey through the shaded markets and quiet courtyard homes of 9th-century Iraq during the peak of the Abbasid Caliphate.",
+      "title": "A Day in the Life of a Merchant in Golden Age Baghdad",
+      "status": "proposed"
+    },
+    "dca1b867": {
+      "attempts": 0,
+      "pitch": "Step into the peaceful neighborhood quarters of feudal Japan to explore how urban merchant families lived, traded, and relaxed.",
+      "title": "A Day in the Life of a Shopkeeper in 17th-Century Edo",
+      "status": "proposed"
+    },
+    "59f8716e": {
+      "pauses": 0,
+      "attempts": 1,
+      "remake_state": "done",
+      "pitch": "Explore the secluded island of Murano to see how Renaissance craft families guarded their glassmaking secrets and managed daily home life.",
+      "title": "A Day in the Life of a Glassmaker in 15th-Century Venice",
+      "status": "produced",
+      "work_slug": "20261203-59f8716e-a1"
+    },
+    "09d1a094": {
+      "attempts": 0,
+      "pitch": "Discover the soothing rhythms of daily agricultural work, hearthside meals, and family rituals in the lowland Maya countryside.",
+      "title": "How Ordinary Maya Farmers Lived in 8th-Century Mesoamerica",
+      "status": "proposed"
+    },
+    "07c09ecd": {
+      "title": "Why Nobody Wanted to Be a Salt Miner in 19th-Century Austria",
+      "pitch": "Leverages mine safety ledgers and shift logs to reveal how mountain laborers spent twelve-hour days in pitch darkness carving out rock salt to supply European pantries.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "ae80ecb5": {
+      "title": "What Did Ancient Roman Laundry Workers Actually Do All Day?",
+      "pitch": "Unpacks Pompeii wall paintings and legal records to reveal the pungent, surprisingly structured daily routine of fullers who cleaned Rome's clothes using human urine.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "fe45819a": {
+      "pauses": 0,
+      "attempts": 1,
+      "remake_state": "done",
+      "pitch": "Uncover the rich archaeological record of home routines, meals, and wages among the royal tomb builders of Deir el-Medina.",
+      "title": "What Daily Life Was Like for Artisans in Ancient Egypt",
+      "status": "produced",
+      "work_slug": "20261126-fe45819a-a1"
+    }
+  },
+  "scheduled": [],
+  "recent_structures": [
+    "year",
+    "day",
+    "objects",
+    "journey"
+  ],
+  "recent_styles": [
+    "doodle",
+    "doodle"
+  ]
 }
